@@ -1,146 +1,253 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FARM3DLAB | Engenharia e Manufatura Aditiva</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-dark: #090d14;
-            --bg-surface: #111824;
-            --bg-card: #161f2e;
-            --cobalt-primary: #1a5cff;
-            --cobalt-bright: #3b82f6;
-            --cobalt-deep: #0b2d7a;
-            --steel-light: #e2e8f0;
-            --steel-mid: #94a3b8;
-            --steel-dark: #334155;
-            --border-subtle: rgba(148, 163, 184, 0.16);
-            --gradient-cobalt: linear-gradient(135deg, #1a5cff 0%, #0d3ba8 100%);
-            --gradient-steel: linear-gradient(180deg, #f8fafc 0%, #94a3b8 100%);
-        }
+<body>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#home" class="logo-area" aria-label="FARM3DLAB Home">
+                <svg viewBox="0 0 360 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="steelGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#F8FAFC"/>
+                            <stop offset="50%" stop-color="#94A3B8"/>
+                            <stop offset="100%" stop-color="#475569"/>
+                        </linearGradient>
+                        <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#3B82F6"/>
+                            <stop offset="50%" stop-color="#1A5CFF"/>
+                            <stop offset="100%" stop-color="#0B2D7A"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M22 68 L14 60 L14 30 L48 10 L82 30 L82 60 L74 68" stroke="url(#steelGrad)" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M24 64 L18 58 L18 32 L48 14 L78 32 L78 58 L72 64" stroke="url(#cobaltGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+                    <rect x="6" y="34" width="84" height="7" rx="2" fill="url(#steelGrad)"/>
+                    <line x1="6" y1="37.5" x2="90" y2="37.5" stroke="#1E293B" stroke-width="1.5"/>
+                    <rect x="36" y="25" width="24" height="24" rx="4" fill="url(#steelGrad)" stroke="#1E293B" stroke-width="1.5"/>
+                    <rect x="41" y="34" width="14" height="5" rx="2.5" fill="url(#cobaltGrad)"/>
+                    <path d="M42 49 H54 L50 58 H46 L42 49 Z" fill="url(#steelGrad)"/>
+                    <path d="M48 58 C48 63, 54 63, 54 68" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="26" y="68" width="44" height="6" rx="2" fill="url(#cobaltGrad)"/>
+                    <rect x="12" y="76" width="72" height="4" rx="2" fill="url(#steelGrad)"/>
+                    <text x="104" y="62" font-family="'Rajdhani', sans-serif" font-weight="800" font-size="38" letter-spacing="1.5">
+                        <tspan fill="url(#steelGrad)">FARM</tspan><tspan fill="url(#cobaltGrad)">3D</tspan><tspan fill="url(#steelGrad)">LAB</tspan>
+                    </text>
+                    <text x="106" y="78" font-family="'Inter', sans-serif" font-weight="600" font-size="9.5" letter-spacing="3.2" fill="#94A3B8">
+                        ENGENHARIA &amp; MANUFATURA ADITIVA
+                    </text>
+                </svg>
+            </a>
 
-        html {
-            scroll-behavior: smooth;
-        }
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">☰</button>
 
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-dark);
-            color: var(--steel-light);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#servicos">SERVIÇOS</a></li>
+                <li><a href="#materiais">MATERIAIS</a></li>
+                <li><a href="#projetos">PROJETOS</a></li>
+                <li><a href="#empresa">EMPRESA</a></li>
+                <li><a href="#contato" class="btn-nav">ORÇAMENTO</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        h1, h2, h3, h4, .brand-font {
-            font-family: 'Rajdhani', sans-serif;
-            letter-spacing: 0.03em;
-        }
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="circuit-left" aria-hidden="true">
+                <span>Z: 0.16mm</span>
+                <span>265°C</span>
+                <span>CAD // STL</span>
+                <span>0.00mm</span>
+            </div>
 
-        .container {
-            width: 100%;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="dot"></span>
+                        Impressão 3D Industrial &amp; Engenharia Reversa
+                    </div>
+                    <h1>Manufatura aditiva <span>com precisão de engenharia para a sua demanda.</span></h1>
+                    <p>Do modelamento CAD à produção seriada em polímeros de engenharia reforçados com fibra de carbono. Desenvolvemos peças funcionais, gabaritos e protótipos sob medida.</p>
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn-gradient">Conheça Nossos Projetos</a>
+                        <a href="#contato" class="btn-outline">Enviar Arquivo STL / STEP</a>
+                    </div>
+                </div>
 
-        /* Header & Navigation */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 1000;
-            background: rgba(9, 13, 20, 0.88);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border-subtle);
-        }
+                <div class="hero-showcase">
+                    <div class="showcase-svg-wrap">
+                        <svg width="240" height="200" viewBox="0 0 240 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="heroSteel" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#F1F5F9"/>
+                                    <stop offset="55%" stop-color="#64748B"/>
+                                    <stop offset="100%" stop-color="#1E293B"/>
+                                </linearGradient>
+                                <linearGradient id="heroBlue" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#60A5FA"/>
+                                    <stop offset="50%" stop-color="#1A5CFF"/>
+                                    <stop offset="100%" stop-color="#091E54"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M52 145 L36 128 L36 62 L120 18 L204 62 L204 128 L188 145" stroke="url(#heroSteel)" stroke-width="10" stroke-linejoin="round"/>
+                            <path d="M56 138 L44 124 L44 66 L120 26 L196 66 L196 124 L184 138" stroke="url(#heroBlue)" stroke-width="4" stroke-linejoin="round"/>
+                            <rect x="14" y="70" width="212" height="14" rx="3" fill="url(#heroSteel)"/>
+                            <line x1="14" y1="77" x2="226" y2="77" stroke="#0F172A" stroke-width="2.5"/>
+                            <rect x="92" y="50" width="56" height="54" rx="8" fill="url(#heroSteel)" stroke="#0F172A" stroke-width="2"/>
+                            <rect x="104" y="72" width="32" height="10" rx="5" fill="url(#heroBlue)"/>
+                            <path d="M106 104 H134 L125 124 H115 L106 104 Z" fill="url(#heroSteel)"/>
+                            <path d="M120 124 C120 133, 134 133, 134 140" stroke="#3B82F6" stroke-width="4" stroke-linecap="round"/>
+                            <rect x="74" y="140" width="92" height="10" rx="3" fill="url(#heroBlue)"/>
+                            <rect x="66" y="152" width="108" height="10" rx="3" fill="url(#heroBlue)" opacity="0.85"/>
+                            <rect x="34" y="166" width="172" height="8" rx="3" fill="url(#heroSteel)"/>
+                        </svg>
+                    </div>
+                    <div class="telemetry-grid">
+                        <div class="telemetry-item">
+                            <span>Tolerância</span>
+                            <strong>± 0.15 mm</strong>
+                        </div>
+                        <div class="telemetry-item">
+                            <span>Câmara</span>
+                            <strong>Aquecida 60°C</strong>
+                        </div>
+                        <div class="telemetry-item">
+                            <span>Volume Max</span>
+                            <strong>350×350 mm</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        nav {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            height: 82px;
-        }
+        <!-- Services Section -->
+        <section id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Soluções Técnicas</span>
+                    <h2>Serviços Especializados</h2>
+                    <p>Atuamos em todas as etapas do desenvolvimento de peças técnicas, desde a concepção tridimensional até a entrega pronta para operação.</p>
+                </div>
 
-        .logo-area {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="circle-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3>Modelagem CAD &amp; Engenharia Reversa</h3>
+                        <p>Desenvolvimento de modelos 3D paramétricos (STEP/STL) a partir de croquis, ideias ou levantamento dimensional de peças quebradas e fora de linha.</p>
+                        <a href="#contato" class="service-link" data-service="Modelagem CAD & Engenharia Reversa">Solicitar Estudo →</a>
+                    </div>
 
-        .logo-area svg {
-            height: 52px;
-            width: auto;
-            filter: drop-shadow(0 4px 10px rgba(26, 92, 255, 0.25));
-        }
+                    <div class="service-item">
+                        <div class="circle-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18"/>
+                                <path d="M9 21V9"/>
+                                <circle cx="15" cy="15" r="2"/>
+                            </svg>
+                        </div>
+                        <h3>Impressão 3D Funcional &amp; Lotes</h3>
+                        <p>Fabricação aditiva em farm de alta velocidade com controle térmico fechado, ideal para protótipos mecânicos, peças finais e pequenas séries.</p>
+                        <a href="#contato" class="service-link" data-service="Impressão 3D Funcional & Lotes">Cotar Impressão →</a>
+                    </div>
 
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 32px;
-            align-items: center;
-        }
+                    <div class="service-item">
+                        <div class="circle-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"/>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                            </svg>
+                        </div>
+                        <h3>Gabaritos, Dispositivos &amp; Reposição</h3>
+                        <p>Substituição ágil de engrenagens, suportes de sensores, caixas de comando e gabaritos de montagem para manutenção industrial e agro.</p>
+                        <a href="#contato" class="service-link" data-service="Gabaritos, Dispositivos & Reposição">Falar com Engenheiro →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        .nav-links a {
-            text-decoration: none;
-            color: var(--steel-mid);
-            font-weight: 600;
-            font-size: 0.88rem;
-            letter-spacing: 0.08em;
-            transition: color 0.25s ease;
-            position: relative;
-        }
+        <!-- Materials Section -->
+        <section id="materiais" class="materials-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Polímeros de Engenharia</span>
+                    <h2>Seleção de Materiais Técnicos</h2>
+                    <p>Compare as propriedades mecânicas e térmicas dos filamentos utilizados em nossa linha de produção.</p>
+                </div>
 
-        .nav-links a:hover,
-        .nav-links a.active {
-            color: #ffffff;
-        }
+                <div class="material-tabs" role="tablist">
+                    <button class="mat-tab active" data-mat="petgcf">PETG-CF (Fibra de Carbono)</button>
+                    <button class="mat-tab" data-mat="asa">ASA / ABS Industrial</button>
+                    <button class="mat-tab" data-mat="pa12">Nylon PA12-CF</button>
+                    <button class="mat-tab" data-mat="tpu">TPU 95A Flexível</button>
+                    <button class="mat-tab" data-mat="pla">PLA+ Alta Precisão</button>
+                </div>
 
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -6px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--cobalt-primary);
-            transition: width 0.25s ease;
-        }
+                <div class="material-panel">
+                    <div class="mat-info">
+                        <h3 id="matTitle">PETG-CF (Reforçado com Fibra de Carbono)</h3>
+                        <span class="mat-subtitle" id="matSubtitle">Alta rigidez estrutural, excelente estabilidade dimensional e acabamento fosco técnico.</span>
+                        <p id="matDesc">Combina a facilidade de processamento e resistência química do PETG com fibras curtas de carbono, reduzindo empenamentos e elevando o módulo de elasticidade para suportes mecânicos e gabaritos.</p>
+                        <div class="mat-apps" id="matApps">
+                            <span>Suportes de Sensores</span>
+                            <span>Gabaritos de Linha</span>
+                            <span>Peças Automotivas</span>
+                            <span>Carcaças Estruturais</span>
+                        </div>
+                        <a href="#contato" class="btn-gradient" id="matQuoteBtn">Cotar Peça neste Material</a>
+                    </div>
 
-        .nav-links a:hover::after,
-        .nav-links a.active::after {
-            width: 100%;
-        }
+                    <div class="mat-bars">
+                        <div class="bar-row">
+                            <label><span>Resistência Mecânica / Rigidez</span><span id="valMech">88%</span></label>
+                            <div class="bar-track"><div class="bar-fill" id="barMech" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="bar-row">
+                            <label><span>Resistência Térmica (HDT)</span><span id="valTemp">80%</span></label>
+                            <div class="bar-track"><div class="bar-fill" id="barTemp" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="bar-row">
+                            <label><span>Resistência ao Impacto</span><span id="valImpact">76%</span></label>
+                            <div class="bar-track"><div class="bar-fill" id="barImpact" style="width: 76%;"></div></div>
+                        </div>
+                        <div class="bar-row">
+                            <label><span>Resistência UV &amp; Intempéries</span><span id="valUv">85%</span></label>
+                            <div class="bar-track"><div class="bar-fill" id="barUv" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        .btn-nav {
-            background: var(--gradient-cobalt);
-            color: #fff !important;
-            padding: 10px 20px;
-            border-radius: 6px;
-            border: 1px solid rgba(59, 130, 246, 0.4);
-            box-shadow: 0 4px 14px rgba(26, 92, 255, 0.3);
-        }
+        <!-- Portfolio Section -->
+        <section id="projetos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Aplicações Reais</span>
+                    <h2>Portfólio de Projetos</h2>
+                    <p>Exemplos de peças desenvolvidas e fabricadas sob demanda com foco em durabilidade e repetibilidade.</p>
+                </div>
 
-        .btn-nav::after {
-            display: none;
-        }
-
-        .mobile-toggle {
-            display: none;
-            background: none;
-            border: 1px solid var(--border-subtle);
-            color: #fff;
-            padding: 8px 12px;
-            border-radius: 6px;
-            cursor: pointer;
+                <div class="portfolio-grid">
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <span class="project-badge">Automação Industrial</span>
+                            <svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5">
+                                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                                <circle cx="9" cy="9" r="1.5"/>
+                                <circle cx="15" cy="9" r="1.5"/>
+                                <circle cx="9" cy="15" r="1.5"/>
+                                <circle cx="15" cy="15" r="1.5"/>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <h3>Suporte Modular para Sensores Indutivos</h3>
+                                <p>Conjunto articulado impresso em PETG-CF para fixação rígida em bancadas de teste elétrico sem interferência magnética.</p>
+                            </div>
+                            <button class="btn-spec" data-project="0">Ver Ficha
