@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARM3DLAB | Engenharia e Manufatura Aditiva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #090d14;
+            --bg-surface: #111824;
+            --bg-card: #161f2e;
+            --cobalt-primary: #1a5cff;
+            --cobalt-bright: #3b82f6;
+            --cobalt-deep: #0b2d7a;
+            --steel-light: #e2e8f0;
+            --steel-mid: #94a3b8;
+            --steel-dark: #334155;
+            --border-subtle: rgba(148, 163, 184, 0.16);
+            --gradient-cobalt: linear-gradient(135deg, #1a5cff 0%, #0d3ba8 100%);
+            --gradient-steel: linear-gradient(180deg, #f8fafc 0%, #94a3b8 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--steel-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .brand-font {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(9, 13, 20, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 82px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-area svg {
+            height: 52px;
+            width: auto;
+            filter: drop-shadow(0 4px 10px rgba(26, 92, 255, 0.25));
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--steel-mid);
+            font-weight: 600;
+            font-size: 0.88rem;
+            letter-spacing: 0.08em;
+            transition: color 0.25s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #ffffff;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--cobalt-primary);
+            transition: width 0.25s ease;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .btn-nav {
+            background: var(--gradient-cobalt);
+            color: #fff !important;
+            padding: 10px 20px;
+            border-radius: 6px;
+            border: 1px solid rgba(59, 130, 246, 0.4);
+            box-shadow: 0 4px 14px rgba(26, 92, 255, 0.3);
+        }
+
+        .btn-nav::after {
+            display: none;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: 1px solid var(--border-subtle);
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
