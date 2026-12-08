@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARM3DLAB | Engenharia e Manufatura Aditiva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#home" class="logo-area" aria-label="FARM3DLAB Home">
+                <svg viewBox="0 0 360 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="steelGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#F8FAFC"/>
+                            <stop offset="50%" stop-color="#94A3B8"/>
+                            <stop offset="100%" stop-color="#475569"/>
+                        </linearGradient>
+                        <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#3B82F6"/>
+                            <stop offset="50%" stop-color="#1A5CFF"/>
+                            <stop offset="100%" stop-color="#0B2D7A"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M22 68 L14 60 L14 30 L48 10 L82 30 L82 60 L74 68" stroke="url(#steelGrad)" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M24 64 L18 58 L18 32 L48 14 L78 32 L78 58 L72 64" stroke="url(#cobaltGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+                    <rect x="6" y="34" width="84" height="7" rx="2" fill="url(#steelGrad)"/>
+                    <line x1="6" y1="37.5" x2="90" y2="37.5" stroke="#1E293B" stroke-width="1.5"/>
+                    <rect x="36" y="25" width="24" height="24" rx="4" fill="url(#steelGrad)" stroke="#1E293B" stroke-width="1.5"/>
+                    <rect x="41" y="34" width="14" height="5" rx="2.5" fill="url(#cobaltGrad)"/>
+                    <path d="M42 49 H54 L50 58 H46 L42 49 Z" fill="url(#steelGrad)"/>
+                    <path d="M48 58 C48 63, 54 63, 54 68" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="26" y="68" width="44" height="6" rx="2" fill="url(#cobaltGrad)"/>
+                    <rect x="12" y="76" width="72" height="4" rx="2" fill="url(#steelGrad)"/>
+                    <text x="104" y="62" font-family="'Rajdhani', sans-serif" font-weight="800" font-size="38" letter-spacing="1.5">
+                        <tspan fill="url(#steelGrad)">FARM</tspan><tspan fill="url(#cobaltGrad)">3D</tspan><tspan fill="url(#steelGrad)">LAB</tspan>
+                    </text>
+                    <text x="106" y="78" font-family="'Inter', sans-serif" font-weight="600" font-size="9.5" letter-spacing="3.2" fill="#94A3B8">
+                        ENGENHARIA &amp; MANUFATURA ADITIVA
+                    </text>
+                </svg>
+            </a>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#servicos">SERVIÇOS</a></li>
+                <li><a href="#projetos">PROJETOS</a></li>
+                <li><a href="#empresa">EMPRESA</a></li>
+                <li><a href="#contato" class="btn-nav">ORÇAMENTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="dot"></span>
+                        Impressão 3D Industrial &amp; Engenharia Reversa
+                    </div>
+                    <h1>Manufatura aditiva <span>com precisão de engenharia para a sua demanda.</span></h1>
+                    <p>Do modelamento CAD à produção seriada em polímeros de engenharia reforçados com fibra de carbono. Desenvolvemos peças funcionais, gabaritos e protótipos sob medida.</p>
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn-gradient">Conheça Nossos Projetos</a>
+                        <a href="#contato" class="btn-outline">Enviar Arquivo STL / STEP</a>
+                        <a href="https://wa.me/5547988272118" target="_blank" rel="noopener noreferrer" class="btn-wpp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.763.461 3.484 1.336 5.002L2 22l5.148-1.351a9.927 9.927 0 0 0 4.883 1.25h.004c5.515 0 9.969-4.454 9.969-9.97 0-2.664-1.038-5.168-2.922-7.052A9.914 9.914 0 0 0 12.031 2zm5.822 14.139c-.244.687-1.415 1.312-1.946 1.396-.52.082-1.023.148-3.26-.742-2.752-1.095-4.504-3.896-4.641-4.078-.137-.182-1.106-1.472-1.106-2.808s.7-1.994.948-2.266c.248-.273.542-.341.722-.341.181 0 .362.002.52.01.167.008.39-.063.61.466.226.544.77 1.878.838 2.014.068.136.113.295.022.477-.09.182-.136.295-.272.454-.136.159-.286.355-.408.477-.136.136-.278.283-.119.555.158.273.704 1.161 1.511 1.881 1.039.926 1.915 1.213 2.187 1.349.272.136.431.114.59-.068.159-.182.68-.793.861-1.066.181-.272.363-.227.612-.136.249.091 1.585.747 1.856.883.272.136.453.204.521.318.068.113.068.658-.176 1.345z"/>
+                            </svg>
+                            WhatsApp (47) 98827-2118
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Soluções Técnicas</span>
+                    <h2>Serviços Especializados</h2>
+                    <p>Atuamos em todas as etapas do desenvolvimento de peças técnicas, desde a concepção tridimensional até a entrega pronta para operação.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="circle-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3>Modelagem CAD &amp; Engenharia Reversa</h3>
+                        <p>Desenvolvimento de modelos 3D paramétricos (STEP/STL) a partir de croquis, ideias ou levantamento dimensional de peças quebradas e fora de linha.</p>
+                        <a href="#contato" class="service-link" data-service="Modelagem CAD & Engenharia Reversa">Solicitar Estudo →</a>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="circle-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18"/>
+                                <path d="M9 21V9"/>
+                                <circle cx="15" cy="15" r="2"/>
+                            </svg>
+                        </div>
+                        <h3>Impressão 3D Funcional &amp; Lotes</h3>
+                        <p>Fabricação aditiva em farm de alta velocidade com controle térmico fechado, ideal para protótipos mecânicos, peças finais e pequenas séries.</p>
+                        <a href="#contato" class="service-link" data-service="Impressão 3D Funcional & Lotes">Cotar Impressão →</a>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="circle-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"/>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                            </svg>
+                        </div>
+                        <h3>Gabaritos, Dispositivos &amp; Reposição</h3>
+                        <p>Substituição ágil de engrenagens, suportes de sensores, caixas de comando e gabaritos de montagem para manutenção industrial e agro.</p>
+                        <a href="#contato" class="service-link" data-service="Gabaritos, Dispositivos & Reposição">Falar com Engenheiro →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="projetos" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Aplicações Reais</span>
+                    <h2>Portfólio de Projetos</h2>
+                    <p>Exemplos de peças desenvolvidas e fabricadas sob demanda com foco em durabilidade e repetibilidade.</p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <span class="project-badge">Automação Industrial</span>
+                            <svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5">
+                                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                                <circle cx="9" cy="9" r="1.5"/>
+                                <circle cx="15" cy="9" r="1.5"/>
+                                <circle cx="9" cy="15" r="1.5"/>
+                                <circle cx="15" cy="15" r="1.5"/>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <h3>Suporte Modular para Sensores Indutivos</h3>
+                                <p>Conjunto articulado impresso em PETG-CF para fixação rígida em bancadas de teste elétrico sem interferência magnética.</p>
+                            </div>
+                            <button class="btn-spec" data-project="0">Ver Ficha Técnica</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <span class="project-badge">Reposição Mecânica</span>
+                            <svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="4"/>
+                                <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <h3>Engrenagem Helicoidal de Transmissão</h3>
+                                <p>Engenharia reversa de engrenagem descontinuada produzida em Nylon PA12-CF com baixo coeficiente de atrito e alta resistência ao desgaste.</p>
+                            </div>
+                            <button class="btn-spec" data-project="1">Ver Ficha Técnica</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <span class="project-badge">Uso Externo &amp; Agro</span>
+                            <svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <h3>Invólucro Hermético IP65 para Telemetria</h3>
+                                <p>Caixa de proteção em ASA resistente a raios UV com anel de vedação integrado impresso em TPU 95A sob medida.</p>
+                            </div>
+                            <button class="btn-spec" data-project="2">Ver Ficha Técnica</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company & Contact Section -->
+        <section id="empresa" class="contact-section">
+            <div class="container contact-grid">
+                <div class="company-box">
+                    <span class="section-tag">Sobre a FARM3DLAB</span>
+                    <h3>Engenharia aplicada à impressão 3D</h3>
+                    <p>A FARM3DLAB nasceu com o propósito de unir rigor técnico de engenharia e agilidade na manufatura aditiva. Utilizamos equipamentos fechados de alta cinemática, perfis calibrados por material e análise estrutural de orientação de camadas para entregar peças que realmente funcionam em campo.</p>
+                    <ul class="specs-list">
+                        <li><span>✓</span> Atendimento para indústrias, oficinas, agronegócio e projetos individuais</li>
+                        <li><span>✓</span> Produção escalável de 1 peça única até lotes seriados</li>
+                        <li><span>✓</span> Suporte técnico na escolha do polímero e densidade de preenchimento</li>
+                        <li><span>✓</span> Sigilo total sobre arquivos CAD e projetos proprietários</li>
+                    </ul>
+                </div>
+
+                <div id="contato" class="quote-form">
+                    <h3 style="font-size: 1.65rem; color: #fff; margin-bottom: 6px; text-transform: uppercase;">Solicitar Orçamento</h3>
+                    <p style="color: var(--steel-mid); font-size: 0.9rem; margin-bottom: 22px;">Preencha os dados do seu projeto para retornarmos com prazos e valores.</p>
+
+                    <form id="budgetForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nome">Nome / Empresa</label>
+                                <input type="text" id="nome" required placeholder="Ex: João Silva">
+                            </div>
+                            <div class="form-group">
+                                <label for="whatsapp">WhatsApp / Telefone</label>
+                                <input type="tel" id="whatsapp" required placeholder="(47) 99999-9999">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="servicoSelect">Tipo de Serviço</label>
+                                <select id="servicoSelect">
+                                    <option value="Impressão 3D Funcional & Lotes">Impressão 3D (Já tenho o arquivo STL/STEP)</option>
+                                    <option value="Modelagem CAD & Engenharia Reversa">Modelagem CAD / Engenharia Reversa</option>
+                                    <option value="Gabaritos, Dispositivos & Reposição">Peça de Reposição / Dispositivo Sob Medida</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="materialSelect">Material Preferencial</label>
+                                <select id="materialSelect">
+                                    <option value="A definir com suporte técnico">A definir (Preciso de recomendação)</option>
+                                    <option value="PETG-CF (Fibra de Carbono)">PETG-CF (Fibra de Carbono)</option>
+                                    <option value="ASA / ABS Industrial">ASA / ABS Industrial</option>
+                                    <option value="Nylon PA12-CF">Nylon PA12-CF</option>
+                                    <option value="TPU 95A Flexível">TPU 95A Flexível</option>
+                                    <option value="PLA+ Alta Precisão">PLA+ Alta Precisão</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="detalhes">Descrição da Peça, Quantidade e Aplicação</label>
+                            <textarea id="detalhes" rows="4" required placeholder="Descreva dimensões aproximadas, esforços mecânicos, temperatura de trabalho ou quantidade desejada..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-gradient" style="width: 100%; justify-content: center;">Enviar Solicitação de Orçamento</button>
+                        <div class="form-feedback" id="formFeedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong style="color: #fff;">FARM3DLAB</strong> — Engenharia, Prototipagem e Manufatura Aditiva.</p>
+            <p style="margin-top: 6px; font-size: 0.8rem;">Todos os direitos reservados © 2026 FARM3DLAB.</p>
+        </div>
+    </footer>
+
+    <!-- Technical Sheet Modal -->
+    <div class="modal-backdrop" id="projectModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeModal" aria-label="Fechar">&times;</button>
+            <span class="section-tag" id="modalCategory">Categoria</span>
+            <h3 id="modalTitle" style="font-size: 1.7rem; color: #fff; margin-top: 4px;">Título do Projeto</h3>
+            <p id="modalDesc" style="color: var(--steel-mid); font-size: 0.95rem; margin-top: 10px;"></p>
+            <div class="modal-specs">
+                <div><span>Material</span><strong id="modalMat">-</strong></div>
+                <div><span>Preenchimento</span><strong id="modalInfill">-</strong></div>
+                <div><span>Altura de Camada</span><strong id="modalLayer">-</strong></div>
+                <div><span>Prazo de Entrega</span><strong id="modalLead">-</strong></div>
+            </div>
+            <a href="#contato" class="btn-gradient" id="modalQuoteBtn" style="width: 100%; justify-content: center;">Solicitar Projeto Similar</a>
+        </div>
+    </div>
+
+    <script>
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('open'));
+        });
+
+        document.querySelectorAll('.service-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const srv = link.getAttribute('data-service');
+                if (srv) document.getElementById('servicoSelect').value = srv;
+            });
+        });
+
+        const projectsData = [
+            {
+                category: 'Automação Industrial',
+                title: 'Suporte Modular para Sensores Indutivos',
+                desc: 'Desenvolvido para eliminar interferências eletromagnéticas em bancadas de ensaio de motores. Possui canaleta interna para passagem de cabos e ajuste fino milimétrico.',
+                mat: 'PETG-CF (Fibra de Carbono)',
+                infill: '60% Gyroid (6 perímetros)',
+                layer: '0.16 mm',
+                lead: '48 horas'
+            },
+            {
+                category: 'Reposição Mecânica',
+                title: 'Engrenagem Helicoidal de Transmissão',
+                desc: 'Levantamento dimensional de peça original desgastada, correção de perfil de dente envolvente em CAD e produção em Nylon reforçado para operação silenciosa.',
+                mat: 'Nylon PA12-CF',
+                infill: '100% Sólido',
+                layer: '0.12 mm',
+                lead: '72 horas'
+            },
+            {
+                category: 'Uso Externo & Agro',
+                title: 'Invólucro Hermético IP65 para Telemetria',
+                desc: 'Projeto em duas partes com prensa-cabos integrados, insertos metálicos M4 termofixados e junta perimetral flexível impressa em TPU.',
+                mat: 'ASA + TPU 95A',
+                infill: '45% Cúbico',
+                layer: '0.20 mm',
+                lead: '3 dias úteis'
+            }
+        ];
+
+        const modal = document.getElementById('projectModal');
+        const closeModal = document.getElementById('closeModal');
+
+        document.querySelectorAll('.btn-spec').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const p = projectsData[btn.dataset.project];
+                document.getElementById('modalCategory').textContent = p.category;
+                document.getElementById('modalTitle').textContent = p.title;
+                document.getElementById('modalDesc').textContent = p.desc;
+                document.getElementById('modalMat').textContent = p.mat;
+                document.getElementById('modalInfill').textContent = p.infill;
+                document.getElementById('modalLayer').textContent = p.layer;
+                document.getElementById('modalLead').textContent = p.lead;
+                modal.classList.add('open');
+            });
+        });
+
+        closeModal.addEventListener('click', () => modal.classList.remove('open'));
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.classList.remove('open');
+        });
+        document.getElementById('modalQuoteBtn').addEventListener('click', () => {
+            modal.classList.remove('open');
+        });
+
+        document.getElementById('budgetForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value;
+            const feedback = document.getElementById('formFeedback');
+            feedback.textContent = `Obrigado, ${nome}! Sua solicitação foi registrada. Nossa equipe técnica entrará em contato pelo WhatsApp informado.`;
+            feedback.style.display = 'block';
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
